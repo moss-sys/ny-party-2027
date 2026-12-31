@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#062f29"><meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="icon" href="tree.svg" type="image/svg+xml">
+<title>Игра · Новый год 2027</title>
+<link rel="stylesheet" href="welcome.css" id="landingStyle"><style id="modeStyle"></style>
+<script defer src="sync.js"></script><script defer src="entry.js"></script>
+</head>
+<body>
+<div class="landscape" aria-hidden="true">
+<canvas id="flurry"></canvas>
+<svg class="deck" viewBox="0 0 1400 650" preserveAspectRatio="xMidYMin slice">
+<defs>
+ <radialGradient id="glass" cx=".29" cy=".24" r=".78"><stop stop-color="#f7776b"/><stop offset=".52" stop-color="#c4354c"/><stop offset="1" stop-color="#881a30"/></radialGradient>
+ <radialGradient id="ice" cx=".33" cy=".25" r=".76"><stop stop-color="#b3ece1"/><stop offset=".54" stop-color="#48ae9d"/><stop offset="1" stop-color="#0e695e"/></radialGradient>
+ <radialGradient id="honey" cx=".33" cy=".28" r=".77"><stop stop-color="#fff3c9"/><stop offset=".46" stop-color="#ffce71"/><stop offset="1" stop-color="#c9782d"/></radialGradient>
+ <g id="cap"><rect width="32" height="19" x="-16" y="-109" fill="#df9c50" rx="4"/><path d="M-11-106v11m7-11v11m8-11v11m7-11v11" stroke="#ffe8a8" stroke-width="3"/><path d="M-5-109q-4-16 5-16t5 16" stroke="#d7a55c" stroke-width="3" fill="none"/></g>
+ <path id="ray" d="M0-51V0m-12-29 12 9 12-9m-19-11 7 6 7-6" fill="none" stroke="#ffe8bf" stroke-linecap="round" stroke-width="4"/>
+ <g id="flake"><use href="#ray"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/></g>
+ <path id="glint" d="M0-21Q2-2 17 0Q2 2 0 21Q-2 2-17 0Q-2-2 0-21Z" fill="#ffda88"/>
+ <g id="orn"><path d="M0-124V-650" stroke="#d9b670" stroke-width="2"/><use href="#cap"/><circle r="96"/><path d="M-68-42q9-21 34-30" fill="none" stroke="#fff9dc" stroke-opacity=".53" stroke-width="7" stroke-linecap="round"/></g>
+ <clipPath id="mask"><circle r="95.9"/></clipPath>
+</defs>
+<g transform="translate(146 248) rotate(-8) scale(.93)"><use href="#orn" fill="url(#glass)"/><use href="#flake" transform="translate(4 9) scale(1.13)"/></g>
+<g transform="translate(305 92) rotate(6) scale(.4)"><use href="#orn" fill="url(#honey)"/></g>
+<g transform="translate(1230 174) rotate(9) scale(.85)"><use href="#orn" fill="url(#ice)"/>
+<g clip-path="url(#mask)" fill="none" stroke="#ffedbd"><path d="M-105-12Q0 41 105-12M-101 19Q0 72 101 19" stroke-width="4"/>
+<path d="M-102 5l20-4 9 18 20-7 12 18 19-12L-7 34 8 19 24 31 39 15 57 23 67 6 89 9 98-5" stroke-width="5"/></g></g>
+<g transform="translate(1358 360) rotate(-3) scale(.51)"><use href="#orn" fill="url(#honey)"/></g>
+<use href="#glint" x="83" y="406"/><use href="#glint" x="272" y="273"/><use href="#glint" x="1067" y="139"/><use href="#glint" x="1193" y="334"/>
+</svg>
+</div>
+<main id="entry"><div id="progress" role="status"><div class="disc"></div>Открываю игру…</div></main></body></html>
